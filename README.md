@@ -10,7 +10,7 @@
 
 ### Metrics & Coding Activity
 
-<a href="https://wakatime.com/@lerinne">
+<a href="https://github.com/lerinne">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=lerinne&show_icons=true&hide_border=false&bg_color=1E140E&title_color=E6A13E&text_color=F5EBE0&icon_color=CC5500&border_color=4A3020&border_radius=10" alt="GitHub Stats" />
 </a>
 <a href="https://wakatime.com/@lerinne">
