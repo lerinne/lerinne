@@ -17,7 +17,7 @@
 </a>
 
 <a href="https://wakatime.com/@68f1cafc-d1ef-4a40-a12c-3a4305196a32">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/wakatime?username=68f1cafc-d1ef-4a40-a12c-3a4305196a32&layout=compact&bg_color=1E140E&title_color=E6A13E&text_color=F5EBE0&icon_color=CC5500&border_color=4A3020&border_radius=10" alt="WakaTime Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/wakatime?username=68f1cafc-d1ef-4a40-a12c-3a4305196a32&layout=compact&bg_color=1E140E&title_color=E6A13E&text_color=F5EBE0&icon_color=CC5500&border_color=4A3020&border_radius=10&cache_seconds=0" alt="WakaTime Stats" />
 </a>
 
 </div>
